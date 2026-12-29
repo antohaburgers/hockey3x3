@@ -4,8 +4,8 @@
   "description": "",
   "scripts": {
     "test": "node sim.mjs",
-    "build": "vite build --base=./",
-    "dev": "vite"
+    "build": "node build.mjs",
+    "dev": "vite --open /dev.html"
   },
   "keywords": [],
   "author": "",

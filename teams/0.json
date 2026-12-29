@@ -1,1 +1,53 @@
-{"name": "Амур", "code": "АМР", "home": ["#ff6018", "#09234a"], "away": ["#f6fcff", "#ff6018", "#09234a"], "style": "Сила и контратаки", "press": 0.83, "attack": 0.87, "skills": [83, 84, 97, 77, 80], "players": [{"number": 27, "role": "Ц", "speed": 85, "shot": 86, "power": 95, "skill": 78, "defense": 76, "scale": 1}, {"number": 11, "role": "К", "speed": 87, "shot": 85, "power": 93, "skill": 80, "defense": 75, "scale": 0.965}, {"number": 71, "role": "З", "speed": 78, "shot": 80, "power": 100, "skill": 74, "defense": 86, "scale": 1.05}, {"number": 30, "role": "В", "speed": 83, "shot": 84, "power": 97, "skill": 77, "defense": 80, "scale": 1.04}], "keeper": {"reaction": 80, "position": 80, "mobility": 83, "control": 97}}
+{
+  "name": "Амур",
+  "code": "АМР",
+  "home": ["#ff6018", "#09234a"],
+  "away": ["#f6fcff", "#ff6018", "#09234a"],
+  "style": "Сила и контратаки",
+  "press": 0.83,
+  "attack": 0.87,
+  "skills": [83, 84, 97, 77, 80],
+  "players": [
+    {
+      "number": 27,
+      "role": "Ц",
+      "speed": 85,
+      "shot": 86,
+      "power": 95,
+      "skill": 78,
+      "defense": 76,
+      "scale": 1
+    },
+    {
+      "number": 11,
+      "role": "К",
+      "speed": 87,
+      "shot": 85,
+      "power": 93,
+      "skill": 80,
+      "defense": 75,
+      "scale": 0.965
+    },
+    {
+      "number": 71,
+      "role": "З",
+      "speed": 78,
+      "shot": 80,
+      "power": 100,
+      "skill": 74,
+      "defense": 86,
+      "scale": 1.05
+    },
+    {
+      "number": 30,
+      "role": "В",
+      "speed": 83,
+      "shot": 84,
+      "power": 97,
+      "skill": 77,
+      "defense": 80,
+      "scale": 1.04
+    }
+  ],
+  "keeper": { "reaction": 80, "position": 80, "mobility": 83, "control": 97 }
+}

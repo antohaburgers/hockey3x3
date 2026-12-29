@@ -1,1 +1,53 @@
-{"name": "Салават Юлаев", "code": "СЮЛ", "home": ["#00996b", "#053d8d"], "away": ["#f6fcff", "#00996b", "#053d8d"], "style": "Техника и атака", "press": 0.83, "attack": 1, "skills": [88, 90, 74, 96, 76], "players": [{"number": 32, "role": "Ц", "speed": 90, "shot": 92, "power": 72, "skill": 97, "defense": 72, "scale": 1}, {"number": 16, "role": "К", "speed": 92, "shot": 91, "power": 70, "skill": 99, "defense": 71, "scale": 0.965}, {"number": 76, "role": "З", "speed": 83, "shot": 86, "power": 78, "skill": 93, "defense": 82, "scale": 1.05}, {"number": 35, "role": "В", "speed": 88, "shot": 90, "power": 74, "skill": 96, "defense": 76, "scale": 1.04}], "keeper": {"reaction": 76, "position": 76, "mobility": 88, "control": 74}}
+{
+  "name": "Салават Юлаев",
+  "code": "СЮЛ",
+  "home": ["#00996b", "#053d8d"],
+  "away": ["#f6fcff", "#00996b", "#053d8d"],
+  "style": "Техника и атака",
+  "press": 0.83,
+  "attack": 1,
+  "skills": [88, 90, 74, 96, 76],
+  "players": [
+    {
+      "number": 32,
+      "role": "Ц",
+      "speed": 90,
+      "shot": 92,
+      "power": 72,
+      "skill": 97,
+      "defense": 72,
+      "scale": 1
+    },
+    {
+      "number": 16,
+      "role": "К",
+      "speed": 92,
+      "shot": 91,
+      "power": 70,
+      "skill": 99,
+      "defense": 71,
+      "scale": 0.965
+    },
+    {
+      "number": 76,
+      "role": "З",
+      "speed": 83,
+      "shot": 86,
+      "power": 78,
+      "skill": 93,
+      "defense": 82,
+      "scale": 1.05
+    },
+    {
+      "number": 35,
+      "role": "В",
+      "speed": 88,
+      "shot": 90,
+      "power": 74,
+      "skill": 96,
+      "defense": 76,
+      "scale": 1.04
+    }
+  ],
+  "keeper": { "reaction": 76, "position": 76, "mobility": 88, "control": 74 }
+}
