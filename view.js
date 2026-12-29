@@ -1,10 +1,19 @@
+import { flat } from "./canvas.js";
 import * as T from "three";
 import { rink } from "./arena.js";
 import { batch, plane, sheet } from "./geometry.js";
 import { models } from "./animation.js";
 import { speed, clamp, dist, blade } from "./math.js";
 export function view() {
+  const canvas = document.createElement("canvas");
+  let context = canvas.getContext("webgl2", {
+    antialias: true,
+    powerPreference: "high-performance",
+  });
+  if (!context) return flat();
   let renderer = new T.WebGLRenderer({
+      canvas,
+      context,
       antialias: true,
       powerPreference: "high-performance",
     }),
